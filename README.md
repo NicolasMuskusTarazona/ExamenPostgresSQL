@@ -50,3 +50,9 @@ psql --host=localhost --username=admin -d techzone --password
 
 psql -h localhost -U admin -d techzone -W
 ```
+
+## Ejecutar consultas y procedimientos almacenados
+Aqui encontraras dichos archivos
+- 📌 queries.sql → Conjunto de consultas avanzadas para análisis de datos.
+
+- 📌 procedure.sql → Procedimiento almacenado para gestionar ventas con transacciones.
